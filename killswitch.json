@@ -1,6 +1,6 @@
 {
-  "minVersionCode": 0,
-  "latestVersionCode": 0,
+  "minVersionCode": 1,
+  "latestVersionCode": 1,
   "message": "",
   "updateMessage": "This build has been old. Install the new version.",
   "updateUrl": "www.github.com"
